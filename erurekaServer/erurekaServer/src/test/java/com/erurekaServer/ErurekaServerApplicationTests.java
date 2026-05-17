@@ -1,0 +1,13 @@
+package com.erurekaServer;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class ErurekaServerApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
